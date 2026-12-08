@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "fast-xml-parser": "5.11.2",
+    "fast-xml-parser": "5.12.1",
     "html-minifier-terser": "7.2.0",
     "lucide-static": "1.49.0"
   }
